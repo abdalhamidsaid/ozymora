@@ -126,6 +126,13 @@ a{color:inherit}
 .site-foot p{font-size:.9rem;line-height:1.6;margin:0;max-width:34ch;color:#a89d8e}
 .site-foot .fine{grid-column:1/-1;border-top:1px solid #2a2522;margin-top:26px;padding-top:20px;font-family:var(--sans);font-size:.72rem;letter-spacing:.06em;color:#7d7367}
 
+/* the poster swaps for a real embed inside the same box */
+.film{display:flex;flex-direction:column;position:relative}
+.film-head{order:1}
+.film .player,.film>iframe{order:2}
+.film-foot{order:3}
+.film>iframe{position:static!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/9;border:0;display:block;background:#000}
+
 @media (max-width:860px){
   .grid{grid-template-columns:repeat(2,1fr);gap:30px 22px}
   .feature{grid-template-columns:1fr;gap:22px}
