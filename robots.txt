@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdalhamidsaid.github.io/ozymora/sitemap.xml
