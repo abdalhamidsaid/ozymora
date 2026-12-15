@@ -136,7 +136,11 @@ a{color:inherit}
 @media (max-width:560px){
   body{font-size:17px}
   .site-head .wrap{height:64px}
-  .nav{gap:16px;font-size:.7rem}
+  .site-head .wrap{gap:8px;padding:0 18px 0 16px}
+  .nav{gap:9px;font-size:.62rem;letter-spacing:.03em}
+  .brand{gap:8px}
+  .brand b{font-size:.74rem;letter-spacing:.13em}
+  .brand svg{width:24px;height:24px}
   .hero{padding:56px 0 50px}
   .grid{grid-template-columns:1fr;gap:34px}
   .pager{grid-template-columns:1fr;gap:20px}
